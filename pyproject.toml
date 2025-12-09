@@ -1,0 +1,34 @@
+[project]
+name = "genai-studies"
+version = "0.1.0"
+description = "Description."
+readme = "README.md"
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "ipykernel>=7.1.0",
+    "jupyter>=1.1.1",
+    "notebook>=7.4.7",
+    "pandas>=2.3.3",
+    "pydantic>=2.12.3",
+    "pydantic-settings>=2.11.0",
+    "pydantic_ai",
+    "pytest",
+    "pymongo",
+    "openai",
+    "python-dotenv",
+
+    "azure-identity",
+    "azure-search-documents",
+    "azure-identity",
+    "azure-storage-blob",
+    "azure-ai-documentintelligence",
+    "azure-storage-blob",
+    "azure-core",
+    "azure-functions",
+    "azure-functions-durable",
+
+]

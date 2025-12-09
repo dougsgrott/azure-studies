@@ -1,0 +1,16 @@
+.git*
+.vscode
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+local.settings.json
+.env
+.pytest_cache
+tests/
+test_*.py
+README.md
+*.md
+.DS_Store
